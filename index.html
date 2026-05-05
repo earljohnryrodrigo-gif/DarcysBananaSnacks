@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Darcy's Banana Snacks - Fresh Handcrafted Filipino Treats | Cebu</title>
+    <meta name="description"
+        content="Authentic Filipino banana snacks made fresh daily. Turon, banana chips, banana cue & more. Affordable, delicious, handcrafted quality. Order now from Daanbantayan, Cebu.">
+    <meta name="keywords" content="banana snacks, turon, banana chips, Filipino snacks, Cebu, handmade, food delivery">
+    <meta name="author" content="Darcy's Banana Snacks">
+    <meta name="theme-color" content="#FFD93D">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="business.business">
+    <meta property="og:url" content="https://darcysbananasnacks.com">
+    <meta property="og:title" content="Darcy's Banana Snacks - Fresh & Affordable">
+    <meta property="og:description"
+        content="Experience authentic Filipino banana snacks made fresh daily. Handcrafted with quality ingredients. Order from Darcy's today.">
+    <meta property="og:image" content="https://darcysbananasnacks.com/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://darcysbananasnacks.com">
+    <meta name="twitter:title" content="Darcy's Banana Snacks">
+    <meta name="twitter:description" content="Fresh handcrafted banana snacks made daily in Cebu">
+    <meta name="twitter:image" content="https://darcysbananasnacks.com/images/og-image.jpg">
+
+    <!-- Structured Data (Schema Markup) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Darcy's Banana Snacks",
+        "description": "Fresh handcrafted banana snacks made daily",
+        "url": "https://darcysbananasnacks.com",
+        "telephone": "+639555649757",
+        "email": "nancyrodrigo@gmail.com",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Lanao, Daanbantayan",
+            "addressLocality": "Cebu",
+            "postalCode": "6009",
+            "addressCountry": "PH"
+        },
+        "areaServed": {
+            "@type": "City",
+            "name": "Cebu"
+        },
+        "priceRange": "₱20-₱55",
+        "image": "https://darcysbananasnacks.com/images/logo.png",
+        "sameAs": [
+            "https://facebook.com/darcysbananasnacks",
+            "https://instagram.com/darcysbananasnacks"
+        ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/index.min.js"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="logo.png" alt="Darcy's Banana Snacks Logo" class="logo-img">
+                <span class="logo-text">Darcy's</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Darcy's <span>Banana Snacks</span></h1>
+                    <p class="tagline">Fresh, Affordable & Irresistible</p>
+                    <p class="hero-subtitle">Handcrafted banana snacks prepared fresh daily using the finest local
+                        bananas. Perfect for families, students, and anyone craving authentic Filipino flavors with
+                        exceptional quality.</p>
+
+                    <div class="cta-buttons">
+                        <a href="#products" class="btn btn-primary">Our Products</a>
+                        <a href="#about" class="btn btn-secondary">Our Story</a>
+                    </div>
+
+                    <div class="hero-social">
+                        <p class="social-label">Follow Us</p>
+                        <div class="social-icons">
+                            <a href="https://facebook.com/darcysbananasnacks" target="_blank" rel="noopener noreferrer"
+                                class="social-icon" title="Visit us on Facebook" aria-label="Facebook">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg>
+                            </a>
+                            <a href="https://instagram.com/darcysbananasnacks" target="_blank" rel="noopener noreferrer"
+                                class="social-icon" title="Visit us on Instagram" aria-label="Instagram">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0m5.521 11.424c.006.126.009.255.009.387 0 3.88-2.953 8.358-8.358 8.358-1.66 0-3.204-.486-4.506-1.32.23.027.463.042.701.042 1.378 0 2.647-.469 3.655-1.258-1.287-.024-2.376-.875-2.75-2.044.18.035.364.052.553.052.268 0 .529-.034.779-.1-1.345-.271-2.358-1.457-2.358-2.882v-.036c.396.22.85.352 1.339.367-.79-.528-1.309-1.428-1.309-2.449 0-.54.145-1.046.398-1.481 1.449 1.779 3.612 2.955 6.051 3.077-.05-.214-.076-.436-.076-.664 0-1.611 1.307-2.918 2.918-2.918.84 0 1.599.355 2.132.924.665-.131 1.291-.375 1.857-.71-.218.68-.68 1.252-1.283 1.613.591-.072 1.155-.227 1.68-.459-.391.585-.886 1.1-1.453 1.512z" />
+                                </svg>
+                            </a>
+                            <a href="https://wa.me/639555649757" target="_blank" rel="noopener noreferrer"
+                                class="social-icon" title="Message us on WhatsApp" aria-label="WhatsApp">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.272-.099-.471-.148-.67.15-.198.297-.768.966-.941 1.165-.173.199-.347.223-.645.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a6.963 6.963 0 00-6.958 6.963c0 1.528.419 3.02 1.215 4.339L2.67 21.305l4.537-1.19a6.97 6.97 0 004.556 1.454h.005c3.83 0 6.961-3.13 6.961-6.961a6.966 6.966 0 00-6.961-6.962m11.289-12.423h.002C6.618-.149.779 5.338.779 12.107c0 2.126.512 4.223 1.52 6.106L.957 23.614l6.583-1.727a12.046 12.046 0 005.756 1.466h.005c6.775 0 12.294-5.522 12.294-12.3 0-3.283-1.286-6.362-3.617-8.677-2.33-2.315-5.44-3.588-8.725-3.588z" />
+                                </svg>
+                            </a>
+                            <a href="mailto:nancyrodrigo@gmail.com" class="social-icon" title="Send us an email"
+                                aria-label="Gmail">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="logo.png" alt="Darcy's Banana Snacks" class="hero-logo" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Darcy's?</h2>
+                <p>We're committed to quality, value, and genuine customer satisfaction</p>
+                <div class="section-line"></div>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Premium Local Ingredients</h3>
+                    <p>We select only the best local bananas and combine them with quality ingredients. No artificial
+                        flavors, no compromises.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Unbeatable Value</h3>
+                    <p>Enjoy restaurant-quality snacks at prices that won't strain your budget. Great taste shouldn't be
+                        expensive.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Made Fresh Daily</h3>
+                    <p>Every batch is prepared the same day you order. Freshness guaranteed with every bite.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Prepared with Care</h3>
+                    <p>Our team treats every snack with the same attention and passion we'd give our own family.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trust">
+        <div class="container">
+            <div class="trust-badges">
+                <div class="badge-item">
+                    <span class="badge-icon">✓</span>
+                    <h4>Quality Assured</h4>
+                    <p>Fresh ingredients daily</p>
+                </div>
+                <div class="badge-item">
+                    <span class="badge-icon">🛡️</span>
+                    <h4>Secure & Safe</h4>
+                    <p>Protected transactions</p>
+                </div>
+                <div class="badge-item">
+                    <span class="badge-icon">🚚</span>
+                    <h4>Fast Delivery</h4>
+                    <p>Quick local service</p>
+                </div>
+                <div class="badge-item">
+                    <span class="badge-icon">💬</span>
+                    <h4>Always Available</h4>
+                    <p>Responsive customer support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Products</h2>
+                <p>Handcrafted snacks made with care, every single day</p>
+                <div class="section-line"></div>
+            </div>
+            <div class="products-grid" role="region" aria-label="Product listing">
+                <div class="product-card">
+                    <span class="product-badge">Best Seller</span>
+                    <div class="product-image">
+                        <img src="images/bananaturon.jpg"
+                            alt="Banana Turon - Crispy caramelized banana and jackfruit spring rolls" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Banana Turon</h3>
+                        <p class="product-description">Crispy spring rolls filled with sweet banana and jackfruit,
+                            caramelized until golden. A classic Filipino favorite.</p>
+                        <div class="product-price">₱25.00 <span>per piece</span></div>
+                        <div class="product-actions">
+                            <div class="quantity-selector" role="group" aria-label="Quantity selector">
+                                <button class="qty-btn" data-action="decrease" aria-label="Decrease quantity">−</button>
+                                <input type="number" class="qty-input" value="1" min="1" max="99" aria-label="Quantity">
+                                <button class="qty-btn" data-action="increase" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button class="order-btn" data-product="Banana Turon" data-price="25"
+                                aria-label="Add Banana Turon to cart">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <span class="product-badge">Popular</span>
+                    <div class="product-image">
+                        <img src="images/bananafries.jpg"
+                            alt="Banana Fries - Crispy fried banana slices with flavor options" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Banana Fries</h3>
+                        <p class="product-description">Thin-cut banana slices fried to a golden crisp. Choose your
+                            favorite flavor to make it perfectly yours.</p>
+
+                        <div class="flavor-selector">
+                            <label for="fries-flavor">Select Flavor:</label>
+                            <select id="fries-flavor" class="flavor-choice" data-product="Banana Fries"
+                                aria-label="Select flavor for Banana Fries">
+                                <option value="original">Original</option>
+                                <option value="cheese">Cheese</option>
+                                <option value="bbq">BBQ</option>
+                                <option value="sour-cream">Sour Cream</option>
+                            </select>
+                        </div>
+
+                        <div class="product-price">₱35.00 <span>per pack</span></div>
+                        <div class="product-actions">
+                            <div class="quantity-selector" role="group" aria-label="Quantity selector">
+                                <button class="qty-btn" data-action="decrease" aria-label="Decrease quantity">−</button>
+                                <input type="number" class="qty-input" value="1" min="1" max="99" aria-label="Quantity">
+                                <button class="qty-btn" data-action="increase" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button class="order-btn" data-product="Banana Fries" data-price="35"
+                                aria-label="Add Banana Fries to cart">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <span class="product-badge">Fan Favorite</span>
+                    <div class="product-image">
+                        <img src="images/bananachip.jpg" alt="Banana Chips - Crispy, lightly sweetened banana chips"
+                            loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Banana Chips</h3>
+                        <p class="product-description">Perfectly crispy, lightly sweetened banana chips. An irresistible
+                            snack that's great on its own or with your favorite dip.</p>
+
+                        <div class="flavor-selector">
+                            <label for="chips-flavor">Select Flavor:</label>
+                            <select id="chips-flavor" class="flavor-choice" data-product="Banana Chips"
+                                aria-label="Select flavor for Banana Chips">
+                                <option value="original">Original Sweet</option>
+                                <option value="cheese">Cheese</option>
+                                <option value="bbq">BBQ</option>
+                                <option value="sour-cream">Sour Cream</option>
+                            </select>
+                        </div>
+
+                        <div class="product-price">₱30.00 <span>per pack</span></div>
+                        <div class="product-actions">
+                            <div class="quantity-selector" role="group" aria-label="Quantity selector">
+                                <button class="qty-btn" data-action="decrease" aria-label="Decrease quantity">−</button>
+                                <input type="number" class="qty-input" value="1" min="1" max="99" aria-label="Quantity">
+                                <button class="qty-btn" data-action="increase" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button class="order-btn" data-product="Banana Chips" data-price="30"
+                                aria-label="Add Banana Chips to cart">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <span class="product-badge">Classic</span>
+                    <div class="product-image">
+                        <img src="images/bananacue.jpg" alt="Banana Cue - Deep-fried saba banana on a stick"
+                            loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Banana Cue</h3>
+                        <p class="product-description">Deep-fried saba banana coated in caramelized brown sugar on a
+                            wooden stick. Pure nostalgia and comfort in every bite.</p>
+                        <div class="product-price">₱20.00 <span>per stick</span></div>
+                        <div class="product-actions">
+                            <div class="quantity-selector" role="group" aria-label="Quantity selector">
+                                <button class="qty-btn" data-action="decrease" aria-label="Decrease quantity">−</button>
+                                <input type="number" class="qty-input" value="1" min="1" max="99" aria-label="Quantity">
+                                <button class="qty-btn" data-action="increase" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button class="order-btn" data-product="Banana Cue" data-price="20"
+                                aria-label="Add Banana Cue to cart">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <span class="product-badge">Homemade</span>
+                    <div class="product-image">
+                        <img src="images/bananabread.jpg" alt="Banana Bread - Moist and delicious homemade banana bread"
+                            loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Banana Bread</h3>
+                        <p class="product-description">Moist, tender banana bread made with ripe bananas and a hint of
+                            vanilla. A delicious treat that pairs perfectly with coffee.</p>
+                        <div class="product-price">₱40.00 <span>per pack</span></div>
+                        <div class="product-actions">
+                            <div class="quantity-selector" role="group" aria-label="Quantity selector">
+                                <button class="qty-btn" data-action="decrease" aria-label="Decrease quantity">−</button>
+                                <input type="number" class="qty-input" value="1" min="1" max="99" aria-label="Quantity">
+                                <button class="qty-btn" data-action="increase" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button class="order-btn" data-product="Banana Bread" data-price="40"
+                                aria-label="Add Banana Bread to cart">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <span class="product-badge">New</span>
+                    <div class="product-image">
+                        <img src="images/bananasplit.jpg"
+                            alt="Banana Split - Fresh banana slices with ice cream and toppings" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Banana Split</h3>
+                        <p class="product-description">Fresh banana slices topped with creamy ice cream, rich chocolate
+                            sauce, and fluffy whipped cream in a convenient cup.</p>
+                        <div class="product-price">₱55.00 <span>per cup</span></div>
+                        <div class="product-actions">
+                            <div class="quantity-selector" role="group" aria-label="Quantity selector">
+                                <button class="qty-btn" data-action="decrease" aria-label="Decrease quantity">−</button>
+                                <input type="number" class="qty-input" value="1" min="1" max="99" aria-label="Quantity">
+                                <button class="qty-btn" data-action="increase" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button class="order-btn" data-product="Banana Split Cup" data-price="55"
+                                aria-label="Add Banana Split to cart">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cart-section">
+                <button class="cart-view-btn" aria-label="View shopping cart">View Your Order</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Customers Say</h2>
+                <p>Real reviews from real customers who love Darcy's</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"Best banana snacks I've ever tasted! Fresh, delicious, and the price is
+                        unbeatable. Darcy's is now my go-to for quality snacks."</p>
+                    <p class="testimonial-author">—April Rose Rodrigo, Lanao</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"Ordered for my kids' party and everyone loved them! Fast delivery,
+                        excellent quality, and so affordable. Highly recommend!"</p>
+                    <p class="testimonial-author">— Jennifer/Jobel Jaboya, Lanao</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"I love the banana turon! It's crispy, not too sweet, and tastes
+                        homemade. This is authentic Filipino quality at its best!"</p>
+                    <p class="testimonial-author">— Melona Narandan Armamento, Maya</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"Customer service is amazing! They were so responsive and helpful. I'll
+                        definitely order again and recommend to friends!"</p>
+                    <p class="testimonial-author">— Earl Johnry Rodrigo, Lanao</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Find answers to common questions about our products and services</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="faq-content">
+                <details class="faq-item">
+                    <summary>How fresh are your snacks?</summary>
+                    <p>All our snacks are made fresh daily! We prepare everything the same day you order. This ensures
+                        maximum freshness and quality in every bite. We use no preservatives or artificial ingredients.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>What are your delivery options?</summary>
+                    <p>We offer local delivery within Cebu. For direct orders, you can pick up from our location in
+                        Daanbantayan or arrange delivery through WhatsApp or phone. Delivery times typically range from
+                        same-day to next-day depending on your location.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Do you have any vegetarian or vegan options?</summary>
+                    <p>Most of our banana snacks are naturally vegetarian! Our Banana Turon, Banana Fries, Banana Chips,
+                        Banana Cue, and Banana Bread are all plant-based. Please contact us for specific ingredient
+                        information if you have allergies.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Can I customize my order?</summary>
+                    <p>Yes! We can customize orders for special events or preferences. Contact us via WhatsApp (+63
+                        9555649757) or email (nancyrodrigo@gmail.com) to discuss bulk orders or custom requests.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>What payment methods do you accept?</summary>
+                    <p>We accept GCash, PayMaya, bank transfers, and Cash on Delivery (COD) for local orders. Online
+                        payments are secure and processed immediately. For bulk orders, we can arrange custom payment
+                        plans.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How long do your snacks last?</summary>
+                    <p>Our snacks are best enjoyed within 3-5 days of purchase when stored in a cool, dry place. For
+                        longer storage, you can refrigerate some items. We recommend consuming them fresh for the best
+                        taste and quality.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Do you offer bulk orders for events?</summary>
+                    <p>Absolutely! We love catering for parties, events, and corporate orders. Please contact us at
+                        least 3-5 days in advance to discuss your requirements and get a custom quote.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Are there any allergens in your products?</summary>
+                    <p>Our products contain bananas and are made in a facility that also processes common allergens. For
+                        detailed ingredient information and allergen warnings, please contact us directly. Your safety
+                        is our priority!</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Darcy's</h2>
+                <p>How we're building something special, one snack at a time</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="about-grid-large">
+                <div class="about-card-large">
+                    <h3>Our Vision</h3>
+                    <p>We're building Darcy's into a trusted neighborhood favorite, known for quality snacks that don't
+                        break the bank. Our goal is simple: to become the go-to choice for anyone craving authentic,
+                        delicious banana snacks made with care.</p>
+                </div>
+                <div class="about-card-large">
+                    <h3>Our Mission</h3>
+                    <p>We're committed to delivering fresh, affordable snacks prepared with quality ingredients and
+                        genuine attention to detail. Every product that leaves our kitchen meets our standards for
+                        taste, freshness, and value. We want our customers to feel confident they're getting something
+                        special.</p>
+                </div>
+            </div>
+
+            <div class="section-header" style="margin-top: 80px;">
+                <h2>Our Core Values</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="values-intro">
+                <p>Every letter in Darcy's stands for something we believe in:</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">D</div>
+                    <h3>Dedication</h3>
+                    <p>We put genuine effort into every batch, ensuring consistent quality and exceptional taste in
+                        every snack.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">A</div>
+                    <h3>Affordability</h3>
+                    <p>Great food should be accessible. We keep our prices fair so families and students can enjoy
+                        quality snacks regularly.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">R</div>
+                    <h3>Respect</h3>
+                    <p>We treat every customer with honesty and kindness. Your trust is something we value and work to
+                        earn daily.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">C</div>
+                    <h3>Care</h3>
+                    <p>From ingredient selection to preparation, we're careful about every step to ensure clean, fresh,
+                        safe snacks.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">Y</div>
+                    <h3>Yield Results</h3>
+                    <p>We measure success by happy customers, consistent quality, and snacks people genuinely love to
+                        eat.</p>
+                </div>
+            </div>
+
+            <div class="section-header" style="margin-top: 80px;">
+                <h2>Meet the Team</h2>
+                <p>The people behind Darcy's</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="owner-story-duo">
+                <div class="owner-item">
+                    <div class="owner-image">
+                        <img src="daryl.jpg" alt="Daryl - Co-Founder" class="owner-photo" loading="lazy">
+                    </div>
+                    <div class="owner-text">
+                        <h3>Daryl</h3>
+                        <p>Co-founder and passionate about creating products our community will love. Daryl brings the
+                            drive and vision that keeps Darcy's moving forward.</p>
+                    </div>
+                </div>
+
+                <div class="owner-item">
+                    <div class="owner-image">
+                        <img src="mama.jpg" alt="Nancy - Co-Founder" class="owner-photo" loading="lazy">
+                    </div>
+                    <div class="owner-text">
+                        <h3>Nancy</h3>
+                        <p>Co-founder and the heart of our operation. Nancy ensures every snack meets our quality
+                            standards and reflects our commitment to excellence.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="combined-story">
+                <h3>Our Journey</h3>
+                <p>We're Daryl and Nancy, the founders of Darcy's Banana Snacks. What started as a simple idea—making
+                    genuinely good snacks at fair prices—has become our mission to bring quality treats to our
+                    community.</p>
+
+                <p>Growing up in Lanao, we learned early that quality and affordability don't have to be mutually
+                    exclusive. We noticed families and students struggling to find snacks that were both delicious and
+                    reasonably priced. That's when we decided to do something about it.</p>
+
+                <p>Today, Darcy's is built on four simple promises:</p>
+
+                <ul class="owner-values">
+                    <li>Fresh ingredients prepared daily with no shortcuts</li>
+                    <li>Prices that work for real budgets</li>
+                    <li>Preparation done with genuine care and attention</li>
+                    <li>Simple, natural ingredients we actually believe in</li>
+                </ul>
+
+                <p>Every snack we make carries the same passion and care we started with. We're proud of what we've
+                    built, and we're grateful for every customer who's trusted us. Thank you for being part of our
+                    story.</p>
+
+                <p class="signature">With gratitude,<br><strong>Daryl & Nancy</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <div id="cartModal" class="cart-modal-overlay">
+        <div class="cart-modal">
+            <div class="cart-modal-header">
+                <h2>Your Order</h2>
+                <button class="cart-close-btn" aria-label="Close cart">✕</button>
+            </div>
+            <div class="cart-modal-body">
+                <div id="cartItems"></div>
+            </div>
+            <div class="cart-modal-footer" id="cartSummary" style="display: none;">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotal" class="total-price">₱0.00</span>
+                </div>
+                <div class="payment-methods">
+                    <label for="payment-method">Payment Method:</label>
+                    <select id="payment-method" aria-label="Select payment method">
+                        <option value="gcash">GCash</option>
+                        <option value="paymaya">PayMaya</option>
+                        <option value="bank">Bank Transfer</option>
+                        <option value="cod">Cash on Delivery</option>
+                    </select>
+                </div>
+                <button class="checkout-btn" onclick="window.checkout()">Complete Order</button>
+                <button class="clear-cart-btn" onclick="window.clearCart()">Clear Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <section id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Questions or ready to place an order? We'd love to hear from you</p>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Contact Details</h3>
+                    <p>Reach out to us through any of these channels. We typically respond within a few hours during
+                        business hours.</p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p><a href="mailto:nancyrodrigo@gmail.com">nancyrodrigo@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <p><a href="tel:+639555649757">+63 9555649757</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-text">
+                                <h4>Location</h4>
+                                <p>Lanao, Daanbantayan, Cebu, Philippines</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Juan Dela Cruz" required
+                                aria-required="true">
+                            <span class="error-message" id="name-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required
+                                aria-required="true">
+                            <span class="error-message" id="email-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" placeholder="Tell us how we can help..." required
+                                aria-required="true"></textarea>
+                            <span class="error-message" id="message-error"></span>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="location-map-section">
+                <h3>Our Location</h3>
+                <p class="map-description">Visit us or get directions to Darcy's Banana Snacks</p>
+                <div class="mapouter">
+                    <div class="gmap_canvas">
+                        <iframe class="gmap_iframe location-map" frameborder="0" scrolling="no" marginheight="0"
+                            marginwidth="0"
+                            src="https://maps.google.com/maps?width=600&amp;height=400&amp;hl=en&amp;q=Lanao%20Daanbantayan%20Cebu&amp;t=h&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
+                            title="Darcy's Banana Snacks location on Google Maps"></iframe>
+                    </div>
+                    <style>
+                        .mapouter {
+                            position: relative;
+                            text-align: right;
+                            width: 100%;
+                            height: 500px;
+                        }
+
+                        .gmap_canvas {
+                            overflow: hidden;
+                            background: none !important;
+                            width: 100%;
+                            height: 500px;
+                        }
+
+                        .gmap_iframe {
+                            width: 100% !important;
+                            height: 500px !important;
+                        }
+                    </style>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Darcy's Banana Snacks. All rights reserved.</p>
+            <p>Email: <a href="mailto:nancyrodrigo@gmail.com">nancyrodrigo@gmail.com</a> | Phone: <a
+                    href="tel:+639555649757">+63 9555649757</a></p>
+        </div>
+    </footer>
+
+    <div class="cart-notification" id="cartNotification" role="alert" aria-live="polite">
+        <div class="cart-notification-icon">✓</div>
+        <div class="cart-notification-text">
+            <h4>Added to Cart</h4>
+            <p id="notificationMessage">Item has been added</p>
+        </div>
+    </div>
+
+    <div id="orderConfirmationModal" class="modal-overlay" role="dialog" aria-labelledby="confirmation-title">
+        <div class="confirmation-modal">
+            <div class="confirmation-header">
+                <h2 id="confirmation-title">Order Confirmed! 🎉</h2>
+                <button class="modal-close-btn" onclick="closeConfirmationModal()"
+                    aria-label="Close confirmation">✕</button>
+            </div>
+            <div class="confirmation-body">
+                <p id="confirmationText"></p>
+                <div id="orderDetails" class="order-details"></div>
+                <p class="confirmation-footer">Thank you for your order! We'll contact you soon with delivery details.
+                </p>
+            </div>
+            <button class="confirmation-btn" onclick="closeConfirmationModal()">Got it!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
